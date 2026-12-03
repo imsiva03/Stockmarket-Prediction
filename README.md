@@ -85,10 +85,6 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-Prem Kumar V
+Sivasankaran N M
 
 ---
-
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub!
