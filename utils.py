@@ -77,7 +77,7 @@ def render_footer() -> None:
             font-size: 0.95rem;
             border-top: 1px solid rgba(148, 163, 184, 0.18);
         ">
-            Made By V.PremKumar
+            Made By Sivasankaran
         </div>
         """,
         unsafe_allow_html=True,
