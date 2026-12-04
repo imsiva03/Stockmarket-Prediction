@@ -33,7 +33,8 @@ def inject_custom_css() -> None:
                 box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
                 border: 1px solid rgba(148, 163, 184, 0.15);
             }
-            .hero {
+            .hero 
+            {
                 background: linear-gradient(135deg, #0f172a, #1d4ed8);
                 padding: 1.4rem 1.6rem;
                 border-radius: 22px;
