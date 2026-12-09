@@ -42,7 +42,6 @@ def inject_custom_css() -> None:
                 margin-bottom: 1rem;
                 box-shadow: 0 18px 45px rgba(29, 78, 216, 0.28);
             }
-            
             .small-note {
                 font-size: 0.9rem;
                 color: #475569;
