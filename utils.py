@@ -16,7 +16,6 @@ def set_page_config() -> None:
 
 
 def inject_custom_css() -> None:
-    
     st.markdown(
         """
         <style>
